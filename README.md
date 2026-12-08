@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hey, I'm Ezra 👋
 
-<!--
-**EzrasWorkstation/EzrasWorkstation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student learning web and mobile development in school while tinkering with custom PCs and Arduino hardware at home. Working toward studying **backend development** in Europe and building practical tools that solve annoying everyday problems.
 
-Here are some ideas to get you started:
+#### 🛠️ What I'm Working With
+* **Currently Learning:** Web Development (HTML/CSS/JS), React Native (Expo), Backend Basics
+* **Hardware & Tinkering:** Arduino, Custom PC Building, Technical Drafting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Current & Upcoming Projects
+* **pc-oled-telemetry:** A universal, sand-weighted external desktop Arduino OLED monitor that pulls live FPS, GPU, and CPU stats from any PC without cluttering my screen.
+* **More School & Home Builds:** Slowly pushing my React Native, web, and hardware experiments here as I build them.
+
+#### 💬 Outside of Code
+* Tweaking my setup, playing way too much Terraria or prototyping weird hardware ideas.
