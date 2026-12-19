@@ -7,7 +7,7 @@ I'm an IT student learning web and mobile development in school while tinkering 
 * **Hardware & Tinkering:** Arduino, Custom PC Building, Technical Drafting
 
 #### 🚀 Current & Upcoming Projects
-* **HTML-Learning-and-practice:** My first live multi-page HTML/CSS site built while studying for my exam ([View Live Site](https://ezrasworkstation.github.io/HTML-Learning-and-practice/about-us.html)).
+* **HTML-Learning-and-practice:** My first live multi-page HTML/CSS site built while studying for my exam ([View Live Site](https://ezrasworkstation.github.io/HTML-Learning-and-practice/index.html)).
 * **pc-oled-telemetry:** A universal, sand-weighted external desktop Arduino OLED monitor that pulls live FPS, GPU, and CPU stats from any PC without cluttering my screen.
 * (delayed, broke af and i realized that i need to get a proper desk instead of using a foldable picnic table before i take on stuff like this TwT)
 * **More School & Home Builds:** Slowly pushing my React Native, web, and hardware experiments here as I build them.
