@@ -8,6 +8,7 @@ I'm an IT student learning web and mobile development in school while tinkering 
 
 #### 🚀 Current & Upcoming Projects
 * **pc-oled-telemetry:** A universal, sand-weighted external desktop Arduino OLED monitor that pulls live FPS, GPU, and CPU stats from any PC without cluttering my screen.
+* (delayed, broke af and i realized that i need to get a propper desk instead of using a foldable picnic table before i take on stuff like this TwT)
 * **More School & Home Builds:** Slowly pushing my React Native, web, and hardware experiments here as I build them.
 
 #### 💬 Outside of Code
